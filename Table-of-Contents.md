@@ -1,2 +1,2 @@
-Initial site setup
-Global settings
+* Initial site setup
+* Global settings
